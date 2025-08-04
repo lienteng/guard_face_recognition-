@@ -1,0 +1,44 @@
+name: guard_checkin_system
+description: Multi-Guard Check-in/out Face Recognition System
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.17.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.0.5
+  
+  # Camera & ML
+  camera: ^0.10.5
+  google_ml_kit: ^0.20.0
+  tflite_flutter: ^0.11.0
+  shared_preferences: ^2.5.3
+  flutter_tts: ^4.0.2
+  google_mlkit_face_detection: ^0.13.1
+  
+  # Device Info
+  device_info_plus: ^9.1.0
+  path_provider: ^2.1.5
+  
+  # HTTP
+  http: ^1.1.0
+  path: ^1.8.3
+  
+  # UI
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/facenet.tflite
